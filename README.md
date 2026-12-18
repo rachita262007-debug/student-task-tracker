@@ -127,11 +127,41 @@ The application was tested manually for:
 - Checking data persistence after refreshing the browser.
 - Running frontend ESLint checks.
 
-## AI-Assisted Development
+## AI Development Experience (Code0)
 
-Code0 was used during development as an AI-assisted coding tool.
+Code0 was used as an AI development assistant during the early planning and development stages of this project. I reviewed its suggestions, checked the generated code, and tested the application during development.
 
-Development activities, AI assistance, independent verification, and outcomes are documented based on the actual development process.
+### Examples of Code0 Assistance
+
+**1. Understanding the Existing React Application**
+- **Task:** Understand the original Vite React `App.jsx` structure.
+- **Code0 assistance:** Explained the imports, React component, `useState`, JSX structure, and click handler.
+- **Independent verification:** Reviewed the explanation against the existing source code.
+- **Outcome:** Improved my understanding of the starter React application. No files were modified during this activity.
+
+**2. Planning the Application Architecture**
+- **Task:** Plan a beginner-friendly structure for the Student Task Tracker.
+- **Code0 assistance:** Suggested component responsibilities, task data structure, and how React components could communicate using props.
+- **Independent verification:** Reviewed the proposed structure and checked that the task data model would support the planned features and future backend integration.
+- **Outcome:** Established a phased development plan before implementation. No files were modified during this planning activity.
+
+**3. Implementing the Initial Task Data Model**
+- **Task:** Replace the default counter screen with an initial student task list.
+- **Code0 assistance:** Inspected the project and modified `client/src/App.jsx` to introduce task state using `useState`, add three sample tasks, and display them in a read-only list.
+- **Independent verification:** Reviewed the generated code and checked that it followed the requested task structure. The application was subsequently developed further and its final features were manually tested.
+- **Outcome:** Created the initial task-list foundation for the project.
+
+### Independent Testing and Verification
+
+The final application was manually tested in the browser. The following features were checked:
+
+- Adding a task
+- Editing a task
+- Deleting a task
+- Marking tasks as completed or pending
+- Data persistence after refreshing the application
+
+Code0 assisted with selected development activities; it did not independently build the entire MERN application. Backend integration, further development, debugging, and final testing were handled separately.
 
 ## Limitations
 
