@@ -4,7 +4,7 @@ import axios from 'axios'
 import TaskForm from './components/TaskForm'
 import './App.css'
 
-const API_URL = 'http://localhost:5000/api/tasks'
+const API_URL = 'https://student-task-tracker-api-xjj8.onrender.com/api/tasks'
 
 function App() {
   const [tasks, setTasks] = useState([])
