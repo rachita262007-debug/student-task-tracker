@@ -3,6 +3,12 @@
 
 A MERN stack web application that helps students organise their academic tasks, manage deadlines, and track their progress.
 
+## Live Demo
+
+- **Frontend:** https://student-task-tracker-sigma.vercel.app/
+- **Backend API:** https://student-task-tracker-api-xjj8.onrender.com
+- **GitHub:** https://github.com/rachita262007-debug/student-task-tracker
+
 ## Features
 
 - Add tasks with a title, subject, due date, and priority.
