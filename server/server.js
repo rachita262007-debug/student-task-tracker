@@ -8,7 +8,12 @@ const taskRoutes = require('./routes/taskRoutes')
 
 const app = express()
 
-app.use(cors({ origin: 'http://localhost:5173' }))
+app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    'https://student-task-tracker-sigma.vercel.app'
+  ]
+}))
 app.use(express.json())
 
 app.get('/', (req, res) => {
